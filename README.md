@@ -1,6 +1,6 @@
 <div align="center">
 
-# ACL27-Harness-Learning
+# Harness-Learning
 
 **Modular harness evolution for the [pi](https://github.com/earendil-works/pi) coding agent.**
 
