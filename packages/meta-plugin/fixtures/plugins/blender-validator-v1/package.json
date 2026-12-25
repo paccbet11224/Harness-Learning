@@ -1,0 +1,22 @@
+{
+  "name": "@fixture/blender-validator-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Validate Blender scenes and renders",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "blender-validator",
+      "role": "domain",
+      "domains": [
+        "3d"
+      ],
+      "capabilities": [
+        "scene-validation"
+      ],
+      "description": "Validate Blender scenes and renders"
+    }
+  }
+}

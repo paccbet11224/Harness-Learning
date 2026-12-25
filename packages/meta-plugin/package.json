@@ -1,0 +1,22 @@
+{
+  "name": "@acl27/pi-harness-meta",
+  "version": "0.1.0",
+  "description": "Harness Learning meta plugin for pi: plugin capability registry, harness profiles, evaluation runner, traces and tools (requires a strategy plugin)",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package", "pi-extension", "harness-learning"],
+  "pi": {
+    "extensions": ["./src/index.ts"],
+    "harness": {
+      "id": "harness-meta",
+      "role": "meta",
+      "description": "Harness Learning environment, plugin registry, evaluator and router"
+    }
+  },
+  "scripts": {
+    "harness": "node src/cli.ts"
+  },
+  "devDependencies": {
+    "typebox": "1.4.10"
+  }
+}

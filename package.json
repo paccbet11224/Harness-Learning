@@ -1,0 +1,26 @@
+{
+  "name": "acl27-harness-learning",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Harness Learning: modular pi-package plugin evolution with PPO-style and GRPO-style outer strategies",
+  "type": "module",
+  "license": "MIT",
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.ts",
+    "typecheck": "tsc --noEmit",
+    "setup": "bash scripts/setup.sh",
+    "tui": "node tui/tui.mjs",
+    "harness": "node packages/meta-plugin/src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "typebox": "1.4.10",
+    "typescript": "^5.9.3"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  }
+}

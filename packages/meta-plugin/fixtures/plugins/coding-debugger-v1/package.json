@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/coding-debugger-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Debugging helper plugin for coding",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "coding-debugger",
+      "role": "domain",
+      "domains": [
+        "coding"
+      ],
+      "capabilities": [
+        "debugging",
+        "trace-analysis"
+      ],
+      "description": "Debugging helper plugin for coding"
+    }
+  }
+}

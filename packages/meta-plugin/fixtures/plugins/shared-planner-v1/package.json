@@ -1,0 +1,26 @@
+{
+  "name": "@fixture/shared-planner-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cross-domain planning and task decomposition",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "shared-planner",
+      "role": "shared",
+      "domains": [
+        "coding",
+        "robot",
+        "3d",
+        "math"
+      ],
+      "capabilities": [
+        "planning",
+        "task-decomposition"
+      ],
+      "description": "Cross-domain planning and task decomposition"
+    }
+  }
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "robot-dev-01",
+    "domain": "robot",
+    "prompt": "A robot starts at (0,0), moves right 2 then up 1. What is its final position? Reply as x,y.",
+    "scoring": {
+      "type": "exact",
+      "expected": "2,1"
+    },
+    "weight": 1
+  },
+  {
+    "id": "robot-dev-02",
+    "domain": "robot",
+    "prompt": "A robot faces north and turns 90 degrees clockwise. Which direction does it face? Reply with one lowercase word.",
+    "scoring": {
+      "type": "exact",
+      "expected": "east"
+    },
+    "weight": 1
+  },
+  {
+    "id": "robot-dev-03",
+    "domain": "robot",
+    "prompt": "A robot arms has 2 joints and adds 1 more joint. How many joints does it have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "3"
+    },
+    "weight": 1
+  },
+  {
+    "id": "robot-dev-04",
+    "domain": "robot",
+    "prompt": "A robot at (3,3) moves left 3. What is its x coordinate? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "0"
+    },
+    "weight": 1
+  },
+  {
+    "id": "robot-dev-05",
+    "domain": "robot",
+    "prompt": "A robot needs to move 6 meters at 2 meters per second. How many seconds does it take? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "3"
+    },
+    "weight": 1
+  },
+  {
+    "id": "robot-dev-06",
+    "domain": "robot",
+    "prompt": "A robot faces east and turns 180 degrees. Which direction does it face? Reply with one lowercase word.",
+    "scoring": {
+      "type": "exact",
+      "expected": "west"
+    },
+    "weight": 1
+  }
+]

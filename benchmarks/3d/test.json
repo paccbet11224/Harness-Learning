@@ -1,0 +1,42 @@
+[
+  {
+    "id": "3d-test-01",
+    "domain": "3d",
+    "prompt": "How many faces does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "6"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-test-02",
+    "domain": "3d",
+    "prompt": "How many vertices does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "8"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-test-03",
+    "domain": "3d",
+    "prompt": "How many edges does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "12"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-test-04",
+    "domain": "3d",
+    "prompt": "A 2x2x2 cube grid contains how many unit cubes? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "8"
+    },
+    "weight": 1
+  }
+]

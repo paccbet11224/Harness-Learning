@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/math-verifier-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Math answer verification plugin",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "math-verifier",
+      "role": "domain",
+      "domains": [
+        "math"
+      ],
+      "capabilities": [
+        "symbolic-check",
+        "answer-verification"
+      ],
+      "description": "Math answer verification plugin"
+    }
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "name": "@fixture/shared-verifier-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Cross-domain answer verification and self-check",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "shared-verifier",
+      "role": "shared",
+      "domains": [
+        "coding",
+        "robot",
+        "3d",
+        "math"
+      ],
+      "capabilities": [
+        "verification",
+        "self-check"
+      ],
+      "description": "Cross-domain answer verification and self-check"
+    }
+  }
+}

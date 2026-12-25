@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/robot-planner-v2",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Robot task planner",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "robot-planner",
+      "role": "domain",
+      "domains": [
+        "robot"
+      ],
+      "capabilities": [
+        "task-planning",
+        "action-sequencing"
+      ],
+      "description": "Robot task planner"
+    }
+  }
+}

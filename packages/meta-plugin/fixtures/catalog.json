@@ -1,0 +1,364 @@
+{
+  "version": 1,
+  "description": "Fixture plugin catalog for offline smoke and algorithm tests",
+  "plugins": [
+    {
+      "id": "shared-verifier",
+      "role": "shared",
+      "domains": [
+        "coding",
+        "robot",
+        "3d",
+        "math"
+      ],
+      "capabilities": [
+        "verification",
+        "self-check"
+      ],
+      "description": "Cross-domain answer verification and self-check",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/shared-verifier-v1",
+          "mock": {
+            "weights": {
+              "coding": 0.06,
+              "robot": 0.05,
+              "3d": 0.04,
+              "math": 0.08
+            },
+            "synergies": {}
+          }
+        },
+        {
+          "version": "1.1.0",
+          "source": "./plugins/shared-verifier-v2",
+          "mock": {
+            "weights": {
+              "coding": 0.1,
+              "robot": 0.08,
+              "3d": 0.07,
+              "math": 0.12
+            },
+            "synergies": {
+              "shared-planner": {
+                "coding": 0.03,
+                "math": 0.02
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shared-planner",
+      "role": "shared",
+      "domains": [
+        "coding",
+        "robot",
+        "3d",
+        "math"
+      ],
+      "capabilities": [
+        "planning",
+        "task-decomposition"
+      ],
+      "description": "Cross-domain planning and task decomposition",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/shared-planner-v1",
+          "mock": {
+            "weights": {
+              "coding": 0.07,
+              "robot": 0.08,
+              "3d": 0.06,
+              "math": 0.05
+            },
+            "synergies": {
+              "coding-tests": {
+                "coding": 0.03
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "shared-formatter",
+      "role": "shared",
+      "domains": [
+        "coding",
+        "robot",
+        "3d",
+        "math"
+      ],
+      "capabilities": [
+        "output-formatting"
+      ],
+      "description": "Structured output formatting plugin",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/shared-formatter-v1",
+          "mock": {
+            "weights": {
+              "coding": 0.03,
+              "robot": 0.02,
+              "3d": 0.02,
+              "math": 0.04
+            },
+            "synergies": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "coding-tests",
+      "role": "domain",
+      "domains": [
+        "coding"
+      ],
+      "capabilities": [
+        "test-generation",
+        "unit-testing"
+      ],
+      "description": "Generate and run tests for coding tasks",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/coding-tests-v1",
+          "mock": {
+            "weights": {
+              "coding": 0.12
+            },
+            "synergies": {}
+          }
+        },
+        {
+          "version": "1.1.0",
+          "source": "./plugins/coding-tests-v2",
+          "mock": {
+            "weights": {
+              "coding": 0.18
+            },
+            "synergies": {
+              "shared-verifier": {
+                "coding": 0.04
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "coding-debugger",
+      "role": "domain",
+      "domains": [
+        "coding"
+      ],
+      "capabilities": [
+        "debugging",
+        "trace-analysis"
+      ],
+      "description": "Debugging helper plugin for coding",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/coding-debugger-v1",
+          "mock": {
+            "weights": {
+              "coding": 0.09
+            },
+            "synergies": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "robot-env-tools",
+      "role": "domain",
+      "domains": [
+        "robot"
+      ],
+      "capabilities": [
+        "environment-tools",
+        "state-inspection"
+      ],
+      "description": "Embodied/robot environment action tools",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/robot-env-tools-v1",
+          "mock": {
+            "weights": {
+              "robot": 0.11
+            },
+            "synergies": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "robot-planner",
+      "role": "domain",
+      "domains": [
+        "robot"
+      ],
+      "capabilities": [
+        "task-planning",
+        "action-sequencing"
+      ],
+      "description": "Robot task planner",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/robot-planner-v1",
+          "mock": {
+            "weights": {
+              "robot": 0.1
+            },
+            "synergies": {}
+          }
+        },
+        {
+          "version": "1.1.0",
+          "source": "./plugins/robot-planner-v2",
+          "mock": {
+            "weights": {
+              "robot": 0.16
+            },
+            "synergies": {
+              "robot-env-tools": {
+                "robot": 0.03
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "blender-scene-tools",
+      "role": "domain",
+      "domains": [
+        "3d"
+      ],
+      "capabilities": [
+        "blender",
+        "scene-tools"
+      ],
+      "description": "Blender scene creation and manipulation tools",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/blender-scene-tools-v1",
+          "mock": {
+            "weights": {
+              "3d": 0.12
+            },
+            "synergies": {}
+          }
+        },
+        {
+          "version": "1.1.0",
+          "source": "./plugins/blender-scene-tools-v2",
+          "mock": {
+            "weights": {
+              "3d": 0.18
+            },
+            "synergies": {
+              "blender-validator": {
+                "3d": 0.04
+              }
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "blender-validator",
+      "role": "domain",
+      "domains": [
+        "3d"
+      ],
+      "capabilities": [
+        "scene-validation"
+      ],
+      "description": "Validate Blender scenes and renders",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/blender-validator-v1",
+          "mock": {
+            "weights": {
+              "3d": 0.08
+            },
+            "synergies": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-calculator",
+      "role": "domain",
+      "domains": [
+        "math"
+      ],
+      "capabilities": [
+        "calculator",
+        "code-execution"
+      ],
+      "description": "Calculator and numeric computation tool",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/math-calculator-v1",
+          "mock": {
+            "weights": {
+              "math": 0.1
+            },
+            "synergies": {}
+          }
+        }
+      ]
+    },
+    {
+      "id": "math-verifier",
+      "role": "domain",
+      "domains": [
+        "math"
+      ],
+      "capabilities": [
+        "symbolic-check",
+        "answer-verification"
+      ],
+      "description": "Math answer verification plugin",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "source": "./plugins/math-verifier-v1",
+          "mock": {
+            "weights": {
+              "math": 0.11
+            },
+            "synergies": {}
+          }
+        },
+        {
+          "version": "1.1.0",
+          "source": "./plugins/math-verifier-v2",
+          "mock": {
+            "weights": {
+              "math": 0.17
+            },
+            "synergies": {
+              "math-calculator": {
+                "math": 0.04
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

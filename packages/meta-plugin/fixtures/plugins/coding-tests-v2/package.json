@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/coding-tests-v2",
+  "version": "1.1.0",
+  "type": "module",
+  "description": "Generate and run tests for coding tasks",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "coding-tests",
+      "role": "domain",
+      "domains": [
+        "coding"
+      ],
+      "capabilities": [
+        "test-generation",
+        "unit-testing"
+      ],
+      "description": "Generate and run tests for coding tasks"
+    }
+  }
+}

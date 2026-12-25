@@ -1,0 +1,62 @@
+[
+  {
+    "id": "3d-dev-01",
+    "domain": "3d",
+    "prompt": "How many faces does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "6"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-dev-02",
+    "domain": "3d",
+    "prompt": "How many vertices does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "8"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-dev-03",
+    "domain": "3d",
+    "prompt": "How many edges does a cube have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "12"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-dev-04",
+    "domain": "3d",
+    "prompt": "A 2x2x2 cube grid contains how many unit cubes? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "8"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-dev-05",
+    "domain": "3d",
+    "prompt": "A cylinder has a circular base and one curved side. How many flat circular faces does it have? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "2"
+    },
+    "weight": 1
+  },
+  {
+    "id": "3d-dev-06",
+    "domain": "3d",
+    "prompt": "Rotate a point (1,0,0) by 90 degrees around Z axis. What is its new x coordinate? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "0"
+    },
+    "weight": 1
+  }
+]

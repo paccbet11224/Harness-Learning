@@ -1,0 +1,62 @@
+[
+  {
+    "id": "coding-dev-01",
+    "domain": "coding",
+    "prompt": "What is the output of print(2 + 3)? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "5"
+    },
+    "weight": 1
+  },
+  {
+    "id": "coding-dev-02",
+    "domain": "coding",
+    "prompt": "What is len([1, 2, 3])? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "3"
+    },
+    "weight": 1
+  },
+  {
+    "id": "coding-dev-03",
+    "domain": "coding",
+    "prompt": "If `def f(x): return x * 2`, what is f(4)? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "8"
+    },
+    "weight": 1
+  },
+  {
+    "id": "coding-dev-04",
+    "domain": "coding",
+    "prompt": "What is the boolean result of (3 > 2 and 5 < 4)? Reply with only true or false.",
+    "scoring": {
+      "type": "exact",
+      "expected": "false"
+    },
+    "weight": 1
+  },
+  {
+    "id": "coding-dev-05",
+    "domain": "coding",
+    "prompt": "What is `'abc'.upper()`? Reply with only the result.",
+    "scoring": {
+      "type": "exact",
+      "expected": "ABC"
+    },
+    "weight": 1
+  },
+  {
+    "id": "coding-dev-06",
+    "domain": "coding",
+    "prompt": "How many elements are in the list [0, 1, 2, 3, 4]? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "5"
+    },
+    "weight": 1
+  }
+]

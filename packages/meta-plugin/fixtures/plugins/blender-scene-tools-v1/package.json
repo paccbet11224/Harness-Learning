@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/blender-scene-tools-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Blender scene creation and manipulation tools",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "blender-scene-tools",
+      "role": "domain",
+      "domains": [
+        "3d"
+      ],
+      "capabilities": [
+        "blender",
+        "scene-tools"
+      ],
+      "description": "Blender scene creation and manipulation tools"
+    }
+  }
+}

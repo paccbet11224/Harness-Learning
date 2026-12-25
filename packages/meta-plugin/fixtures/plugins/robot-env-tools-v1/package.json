@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/robot-env-tools-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Embodied/robot environment action tools",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "robot-env-tools",
+      "role": "domain",
+      "domains": [
+        "robot"
+      ],
+      "capabilities": [
+        "environment-tools",
+        "state-inspection"
+      ],
+      "description": "Embodied/robot environment action tools"
+    }
+  }
+}

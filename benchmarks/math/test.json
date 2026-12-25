@@ -1,0 +1,42 @@
+[
+  {
+    "id": "math-test-01",
+    "domain": "math",
+    "prompt": "Compute 17 * 23. Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "391"
+    },
+    "weight": 1
+  },
+  {
+    "id": "math-test-02",
+    "domain": "math",
+    "prompt": "Solve x + 7 = 19 for x. Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "12"
+    },
+    "weight": 1
+  },
+  {
+    "id": "math-test-03",
+    "domain": "math",
+    "prompt": "What is the derivative of x^2 at x = 3? Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "6"
+    },
+    "weight": 1
+  },
+  {
+    "id": "math-test-04",
+    "domain": "math",
+    "prompt": "Compute 2^10. Reply with only the number.",
+    "scoring": {
+      "type": "exact",
+      "expected": "1024"
+    },
+    "weight": 1
+  }
+]

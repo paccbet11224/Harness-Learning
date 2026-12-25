@@ -1,0 +1,23 @@
+{
+  "name": "@fixture/math-calculator-v1",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Calculator and numeric computation tool",
+  "pi": {
+    "extensions": [
+      "./src/index.ts"
+    ],
+    "harness": {
+      "id": "math-calculator",
+      "role": "domain",
+      "domains": [
+        "math"
+      ],
+      "capabilities": [
+        "calculator",
+        "code-execution"
+      ],
+      "description": "Calculator and numeric computation tool"
+    }
+  }
+}
